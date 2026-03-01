@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="head">
+        <img class="head_img" src="./img/logo-magic.png" alt="logo">
+        <div class="head_div">
+            <div class="head_div--container--interactive">
+                <button class="head_div--container--interactive--btn" id="interactiveBtn">Інтерактив v</button>
+                <div class="head_div--container--interactive--dropdown" id="interactiveMenu">
+                    <div class="head_div--container--interactive--dropdown--item">Числовий</div>
+                    <div class="head_div--container--interactive--dropdown--item">Ігровий</div>
+                    <div class="head_div--container--interactive--dropdown--item">Ознайомчий</div>
+                </div>
+            </div>
+            <p class="head_div--container--team">Наша команда</p>
+            <p class="head_div--container--team">Контакти</p>
+        </div>
+        <div class="head_div--content">
+            <div id="theme" class="theme-switch">
+                <div class="switch-base">
+                    <img id="theme-icon" src="./img/sun.png" alt="theme">
+                </div>
+            </div>
+            <p class="head_div--content--text">Вітаю, <span id="username">User</span> ! </p>
+        </div>
+    </header>
+
+    
+    <main>
+        <section class="year">
+            <div class="year_container">
+                <h1 class="year_container--title">Популярні інтерактивні ігри</h1>
+                <div class="year_container--divider"></div>
+                
+                <div class="year_container--content">
+                    <h3 class="year_container--content--subtitle">Перевір в який рік ти народився</h3>
+                    
+                    <div class="year_container--content--search">
+                        <div class="year_form--group">
+                            <input type="number" id="yearInput" class="year_input" placeholder="Введіть рік народження">
+                            <button id="checkBtn" class="year_button">
+                                <img src="./img/search.png" alt="search">
+                            </button>
+                        </div>
+                        <p id="resultText" class="year_result"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+    </main>
+
+
+
+
+
+    <!-- затемнення фону -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Перша модалка -->
+    <div id="firstModal" class="modal">
+        <div class="modal_card">
+            <button class="modal_card--close" id="closeFirst">✕</button>
+
+            <p class="modal_card--text">Привіт!</p>
+            <p class="modal_card--text">Ви потрапили на сайт інтерактивних ігор та завдань</p>
+            <p class="modal_card--text">Надіємось, що вам сподобається і ви отримаєте позитивні емоції!</p>
+            <p class="modal_card--text">Бажаємо Вам гарно провести час!</p>
+
+            <p class="modal_card--name">Введіть своє ім’я:</p>
+            <input type="text" id="nameInput" placeholder="Ваше ім’я..." class="modal_card--input">
+            <button id="saveBtn" class="modal_card--btn">Зберегти</button>
+        </div>
+    </div>
+
+    <!-- Друга модалка -->
+    <div id="secondModal" class="modal">
+        <div class="modal_card">
+            <button class="modal_card--close" id="closeSecond">✕</button>
+            <h2 class="modal_card--title">Дякую за підписку!</h2>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

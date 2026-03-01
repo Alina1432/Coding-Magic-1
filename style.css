@@ -1,0 +1,347 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+}
+body .head {
+  margin-top: 21px;
+  margin-bottom: 21px;
+  max-width: 1090px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .head_img {
+  cursor: pointer;
+}
+body .head_div {
+  padding: 21px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .head_div--container {
+  max-width: 370px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .head_div--container--content {
+  max-width: 88px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .head_div--container--content--img {
+  cursor: pointer;
+}
+body .head_div--container--team {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin: 50px;
+}
+body .head_div--content {
+  max-width: 185px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body .head_div--content--text {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+}
+body .head_div--container--interactive {
+  position: relative;
+  display: inline-block;
+}
+body .head_div--container--interactive--btn {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border: none;
+  background: #FFFFFF;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+body .head_div--container--interactive--dropdown {
+  position: absolute;
+  width: 160px;
+  background: #FFFFFF;
+  border: 1px solid black;
+  border-radius: 12px;
+  display: none;
+  overflow: hidden;
+}
+body .head_div--container--interactive--dropdown--item {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #000000;
+}
+body .head_div--container--interactive--dropdown--item:hover {
+  background: #F1F1F1;
+}
+body .year {
+  text-align: center;
+  padding: 50px 0;
+}
+body .year_container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+body .year_container--title {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+body .year_container--divider {
+  max-width: 536px;
+  margin: 20px auto 40px;
+  border: 1px solid #7b7a7a;
+  height: 1px;
+}
+body .year_container--content--subtitle {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 36px;
+}
+body .year_container--content--search {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+body .year_form--group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body .year_input {
+  background-color: #D7D7D7;
+  border: none;
+  border-radius: 25px 0 0 25px;
+  padding: 10px;
+  outline: none;
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  width: 215px;
+  box-shadow: 3px 3px 0px 0px rgba(0, 0, 0, 0.2509803922);
+}
+body .year_button {
+  background-color: #000000;
+  border: none;
+  border-radius: 0 25px 25px 0;
+  padding: 7.7px;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px 0px rgba(0, 0, 0, 0.2509803922);
+}
+body .year_result {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+}
+
+body {
+  background-color: white;
+  color: black;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+body.dark-theme {
+  background-color: #000;
+  color: #fff;
+}
+
+.switch-base {
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+#theme-icon {
+  transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+/* світла тема — чорне лого */
+.head_img {
+  content: url("./img/logo-magic.png");
+}
+
+/* Темна тема — біле лого */
+body.dark-theme .head_img {
+  content: url("./img/logo-white.png");
+}
+
+/* затемнення фону */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: none;
+  z-index: 10;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 100;
+}
+.modal_card {
+  position: relative;
+  width: 576px;
+  height: 316px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  background-image: url(./img/bk-modal.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.modal_card--text {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+}
+.modal_card--name {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+  margin-top: 42px;
+  margin-bottom: 10px;
+}
+.modal_card--input {
+  width: 169px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: #D7D7D7;
+  color: #000000;
+  margin-top: 15px;
+  text-align: center;
+}
+.modal_card--btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #000000;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.2509803922);
+}
+.modal_card--btn:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+.modal_card--title {
+  font-family: Montserrat Alternates;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+}
+.modal_card--close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.modal_card--close:hover {
+  transform: scale(1.2);
+}
+
+.head_div.dark-mode {
+  background-color: #000000;
+}
+.head_div.dark-mode .head_div--container--team {
+  color: #FFFFFF;
+}
+.head_div.dark-mode .head_div--container--interactive--btn {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+.head_div.dark-mode .head_div--container--interactive--dropdown {
+  background-color: #222222;
+  border-color: #FFFFFF;
+}
+.head_div.dark-mode .head_div--container--interactive--dropdown--item {
+  color: #FFFFFF !important;
+}
+.head_div.dark-mode .head_div--container--interactive--dropdown--item:hover {
+  background-color: #444444;
+}/*# sourceMappingURL=style.css.map */
